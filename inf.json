@@ -1,0 +1,17 @@
+{
+  "name": "kshelladdon kdash",
+  "author": "kriaiss",
+  "version": "1.0.0",
+  "ktools_version": "2.0.0",
+  "description": "horizontal snap-grid widget dashboard tab for kshell with addon support",
+  "readme": "horizontally scrolling snap-grid widget dashboard tab for `kshell` with built-in and add-on cards.\n\n**highlights:**\n- **14 built-in widgets**: clock, mini clock, weather, system info (compact & full), battery, storage, quick launch, calendar, timer, calculator, now playing, to-do list, and world clock\n- **editable grid layout**: drag cards onto grid slots, add or remove widgets via `+ add widget`, and configure apps, city, or time zones\n- **addon widgets**: automatically loads extra dashboard widget plugins such as `kdashaddon_knotes`\n\n**requires:** `kshell`, optional `psutil` (`sysinfo`/`battery`) and `nowplaying-cli` (`nowplaying`) · **dependencies:** none",
+  "preview": "kdash_dark.png",
+  "screenshots": [
+    "kdash_dark.png",
+    "kdash_light.png"
+  ],
+  "dependencies": [],
+  "preserve": [
+    "kdash.json"
+  ]
+}
